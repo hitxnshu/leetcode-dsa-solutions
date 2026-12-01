@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/hitxnshu/leetcode-dsa-solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0020-valid-parentheses](https://github.com/hitxnshu/leetcode-dsa-solutions/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/hitxnshu/leetcode-dsa-solutions/tree/master/0022-generate-parentheses) |
 | [0049-group-anagrams](https://github.com/hitxnshu/leetcode-dsa-solutions/tree/master/0049-group-anagrams) |
 | [0187-repeated-dna-sequences](https://github.com/hitxnshu/leetcode-dsa-solutions/tree/master/0187-repeated-dna-sequences) |
@@ -186,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/hitxnshu/leetcode-dsa-solutions/tree/master/0020-valid-parentheses) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/hitxnshu/leetcode-dsa-solutions/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/hitxnshu/leetcode-dsa-solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0173-binary-search-tree-iterator](https://github.com/hitxnshu/leetcode-dsa-solutions/tree/master/0173-binary-search-tree-iterator) |
@@ -518,5 +520,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bracket Sequences
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/hitxnshu/leetcode-dsa-solutions/tree/master/0020-valid-parentheses) |
 | [0856-score-of-parentheses](https://github.com/hitxnshu/leetcode-dsa-solutions/tree/master/0856-score-of-parentheses) |
 <!---LeetCode Topics End-->
